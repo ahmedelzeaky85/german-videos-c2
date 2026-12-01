@@ -1,0 +1,128 @@
+{
+ "level": "c2",
+ "day": 20,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day20-line001.mp3",
+   "sentence_id": "de-c2-day20-s01",
+   "fr": "Sprache ist im ständigen Wandel begriffen.",
+   "ar": "اللغة في تغير مستمر",
+   "bytes": 24768
+  },
+  {
+   "line": 2,
+   "file": "day20-line002.mp3",
+   "sentence_id": "de-c2-day20-s02",
+   "fr": "Fremdwörter bereichern den Wortschatz, solange sie sinnvoll sind.",
+   "ar": "الكلمات الأجنبية بتثري المفردات طالما مفيدة",
+   "bytes": 32832
+  },
+  {
+   "line": 3,
+   "file": "day20-line003.mp3",
+   "sentence_id": "de-c2-day20-s03",
+   "fr": "Der Dialekt prägt die regionale Identität.",
+   "ar": "اللهجة بتشكل الهوية الإقليمية",
+   "bytes": 26304
+  },
+  {
+   "line": 4,
+   "file": "day20-line004.mp3",
+   "sentence_id": "de-c2-day20-s04",
+   "fr": "Die Grammatik ist das Gerüst, der Wortschatz das Fleisch.",
+   "ar": "القواعد هي الهيكل والمفردات هي اللحم",
+   "bytes": 34752
+  },
+  {
+   "line": 5,
+   "file": "day20-line005.mp3",
+   "sentence_id": "de-c2-day20-s05",
+   "fr": "Wer mehrere Sprachen spricht, denkt flexibler.",
+   "ar": "اللي بيتكلم لغات كتير بيفكر بمرونة أكتر",
+   "bytes": 29184
+  },
+  {
+   "line": 6,
+   "file": "day20-line006.mp3",
+   "sentence_id": "de-c2-day20-s06",
+   "fr": "Übersetzen heißt immer auch Deuten.",
+   "ar": "الترجمة معناها دايما تفسير",
+   "bytes": 23232
+  },
+  {
+   "line": 7,
+   "file": "day20-line007.mp3",
+   "sentence_id": "de-c2-day20-s07",
+   "fr": "Redewendungen lassen sich selten wörtlich übertragen.",
+   "ar": "التعابير الاصطلاحية نادرا ما تتترجم حرفيا",
+   "bytes": 31488
+  },
+  {
+   "line": 8,
+   "file": "day20-line008.mp3",
+   "sentence_id": "de-c2-day20-s08",
+   "fr": "Jugendsprache folgt eigenen Regeln.",
+   "ar": "لغة الشباب ليها قواعدها",
+   "bytes": 23232
+  },
+  {
+   "line": 9,
+   "file": "day20-line009.mp3",
+   "sentence_id": "de-c2-day20-s09",
+   "fr": "Der Sprachgebrauch spiegelt gesellschaftliche Verhältnisse wider.",
+   "ar": "استخدام اللغة بيعكس أوضاع المجتمع",
+   "bytes": 31872
+  },
+  {
+   "line": 10,
+   "file": "day20-line010.mp3",
+   "sentence_id": "de-c2-day20-s10",
+   "fr": "Wer die Sprache beherrscht, beherrscht den Diskurs.",
+   "ar": "اللي بيمتلك اللغة بيمتلك الخطاب",
+   "bytes": 28992
+  },
+  {
+   "line": 11,
+   "file": "day20-line011.mp3",
+   "sentence_id": "de-c2-day20-s11",
+   "fr": "Die Sprache entwickelt sich im Rhythmus ihrer Sprecher.",
+   "ar": "اللغة بتتطور بإيقاع اللي بيتكلموها",
+   "bytes": 29568
+  },
+  {
+   "line": 12,
+   "file": "day20-line012.mp3",
+   "sentence_id": "de-c2-day20-s12",
+   "fr": "Lehnwörter bereichern den Wortschatz, wenn sie sich einfügen.",
+   "ar": "الكلمات المستعارة بتثري المفردات لما بتندمج",
+   "bytes": 31872
+  },
+  {
+   "line": 13,
+   "file": "day20-line013.mp3",
+   "sentence_id": "de-c2-day20-s13",
+   "fr": "Der Gebrauch setzt sich am Ende immer gegen die Norm durch.",
+   "ar": "الاستخدام في الآخر بيغلب القاعدة",
+   "bytes": 30528
+  },
+  {
+   "line": 14,
+   "file": "day20-line014.mp3",
+   "sentence_id": "de-c2-day20-s14",
+   "fr": "Übersetzen heißt, ein wenig zu verraten, um treu zu bleiben.",
+   "ar": "الترجمة معناها خيانة بسيطة عشان نفضل أوفياء",
+   "bytes": 41088
+  },
+  {
+   "line": 15,
+   "file": "day20-line015.mp3",
+   "sentence_id": "de-c2-day20-s15",
+   "fr": "Die Wörter, die wir wählen, formen unser Denken.",
+   "ar": "الكلمات اللي بنختارها بتشكل تفكيرنا",
+   "bytes": 26688
+  }
+ ]
+}

@@ -1,0 +1,184 @@
+{
+ "level": "c2",
+ "day": 18,
+ "count": 22,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day18-line001.mp3",
+   "sentence_id": "de-c2-day18-s01",
+   "fr": "Omar, wie geht es dir nach dem Umzug?",
+   "ar": "عمر، أخبارك إيه بعد النقل؟",
+   "bytes": 21312
+  },
+  {
+   "line": 2,
+   "file": "day18-line002.mp3",
+   "sentence_id": "de-c2-day18-s02",
+   "fr": "Es war anstrengend, aber ich lebe mich langsam ein.",
+   "ar": "كان متعب لكن بتعود بالتدريج",
+   "bytes": 30144
+  },
+  {
+   "line": 3,
+   "file": "day18-line003.mp3",
+   "sentence_id": "de-c2-day18-s03",
+   "fr": "Wie ist die neue Stadt?",
+   "ar": "المدينة الجديدة عاملة إزاي؟",
+   "bytes": 13632
+  },
+  {
+   "line": 4,
+   "file": "day18-line004.mp3",
+   "sentence_id": "de-c2-day18-s04",
+   "fr": "Größer und lauter, als ich dachte.",
+   "ar": "أكبر وأعلى صوتا مما كنت متخيل",
+   "bytes": 21888
+  },
+  {
+   "line": 5,
+   "file": "day18-line005.mp3",
+   "sentence_id": "de-c2-day18-s05",
+   "fr": "Hast du schon Anschluss gefunden?",
+   "ar": "لقيت أصحاب؟",
+   "bytes": 16704
+  },
+  {
+   "line": 6,
+   "file": "day18-line006.mp3",
+   "sentence_id": "de-c2-day18-s06",
+   "fr": "Ja, die Nachbarn sind erstaunlich freundlich.",
+   "ar": "أيوه الجيران ودودين بشكل مدهش",
+   "bytes": 25152
+  },
+  {
+   "line": 7,
+   "file": "day18-line007.mp3",
+   "sentence_id": "de-c2-day18-s07",
+   "fr": "Das ist nicht selbstverständlich.",
+   "ar": "ده مش أمر بديهي",
+   "bytes": 18048
+  },
+  {
+   "line": 8,
+   "file": "day18-line008.mp3",
+   "sentence_id": "de-c2-day18-s08",
+   "fr": "Gestern haben sie mich zum Essen eingeladen.",
+   "ar": "إمبارح عزموني على الأكل",
+   "bytes": 20928
+  },
+  {
+   "line": 9,
+   "file": "day18-line009.mp3",
+   "sentence_id": "de-c2-day18-s09",
+   "fr": "Wie nett!",
+   "ar": "لطيف جدا!",
+   "bytes": 11328
+  },
+  {
+   "line": 10,
+   "file": "day18-line010.mp3",
+   "sentence_id": "de-c2-day18-s10",
+   "fr": "Es gab ein Gericht, das ich noch nie gegessen hatte.",
+   "ar": "كان فيه أكلة عمري ما أكلتها",
+   "bytes": 28032
+  },
+  {
+   "line": 11,
+   "file": "day18-line011.mp3",
+   "sentence_id": "de-c2-day18-s11",
+   "fr": "Und, hat es geschmeckt?",
+   "ar": "وعجبتك؟",
+   "bytes": 17088
+  },
+  {
+   "line": 12,
+   "file": "day18-line012.mp3",
+   "sentence_id": "de-c2-day18-s12",
+   "fr": "Ungewohnt, aber köstlich.",
+   "ar": "غريبة بس لذيذة",
+   "bytes": 21888
+  },
+  {
+   "line": 13,
+   "file": "day18-line013.mp3",
+   "sentence_id": "de-c2-day18-s13",
+   "fr": "Neues zu probieren erweitert den Horizont.",
+   "ar": "تجربة الجديد بتوسع الأفق",
+   "bytes": 29952
+  },
+  {
+   "line": 14,
+   "file": "day18-line014.mp3",
+   "sentence_id": "de-c2-day18-s14",
+   "fr": "Das sehe ich genauso.",
+   "ar": "أنا شايف كده برضه",
+   "bytes": 13632
+  },
+  {
+   "line": 15,
+   "file": "day18-line015.mp3",
+   "sentence_id": "de-c2-day18-s15",
+   "fr": "Was vermisst du am meisten?",
+   "ar": "إيه أكتر حاجة وحشاك؟",
+   "bytes": 16128
+  },
+  {
+   "line": 16,
+   "file": "day18-line016.mp3",
+   "sentence_id": "de-c2-day18-s16",
+   "fr": "Die vertrauten Gesichter.",
+   "ar": "الوشوش المألوفة",
+   "bytes": 17088
+  },
+  {
+   "line": 17,
+   "file": "day18-line017.mp3",
+   "sentence_id": "de-c2-day18-s17",
+   "fr": "Wir telefonieren bald wieder.",
+   "ar": "هنتكلم قريب",
+   "bytes": 14592
+  },
+  {
+   "line": 18,
+   "file": "day18-line018.mp3",
+   "sentence_id": "de-c2-day18-s18",
+   "fr": "Sehr gern, das tut gut.",
+   "ar": "بكل سرور ده بيريح",
+   "bytes": 19008
+  },
+  {
+   "line": 19,
+   "file": "day18-line019.mp3",
+   "sentence_id": "de-c2-day18-s19",
+   "fr": "Besuch mich, wenn du Zeit hast.",
+   "ar": "زورني لما يكون عندك وقت",
+   "bytes": 17088
+  },
+  {
+   "line": 20,
+   "file": "day18-line020.mp3",
+   "sentence_id": "de-c2-day18-s20",
+   "fr": "Das mache ich, versprochen.",
+   "ar": "هعمل كده وعد",
+   "bytes": 16704
+  },
+  {
+   "line": 21,
+   "file": "day18-line021.mp3",
+   "sentence_id": "de-c2-day18-s21",
+   "fr": "Ich freue mich.",
+   "ar": "مبسوط",
+   "bytes": 11328
+  },
+  {
+   "line": 22,
+   "file": "day18-line022.mp3",
+   "sentence_id": "de-c2-day18-s22",
+   "fr": "Bis bald!",
+   "ar": "لحد قريب!",
+   "bytes": 9408
+  }
+ ]
+}

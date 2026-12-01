@@ -1,0 +1,128 @@
+{
+ "level": "c2",
+ "day": 19,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day19-line001.mp3",
+   "sentence_id": "de-c2-day19-s01",
+   "fr": "Die Retrospektive würdigt das Lebenswerk der Künstlerin.",
+   "ar": "المعرض الاستعادي بيكرم مشوار الفنانة",
+   "bytes": 28992
+  },
+  {
+   "line": 2,
+   "file": "day19-line002.mp3",
+   "sentence_id": "de-c2-day19-s02",
+   "fr": "Das Werk entzieht sich einer eindeutigen Deutung.",
+   "ar": "العمل بيرفض تفسير واحد واضح",
+   "bytes": 28992
+  },
+  {
+   "line": 3,
+   "file": "day19-line003.mp3",
+   "sentence_id": "de-c2-day19-s03",
+   "fr": "Die Komposition lebt von ihren Kontrasten.",
+   "ar": "التكوين عايش على تناقضاته",
+   "bytes": 27648
+  },
+  {
+   "line": 4,
+   "file": "day19-line004.mp3",
+   "sentence_id": "de-c2-day19-s04",
+   "fr": "Der Maler bricht bewusst mit den Konventionen.",
+   "ar": "الرسام بيكسر الأعراف عن قصد",
+   "bytes": 25344
+  },
+  {
+   "line": 5,
+   "file": "day19-line005.mp3",
+   "sentence_id": "de-c2-day19-s05",
+   "fr": "Das Publikum reagierte gespalten.",
+   "ar": "الجمهور انقسم في رد فعله",
+   "bytes": 19392
+  },
+  {
+   "line": 6,
+   "file": "day19-line006.mp3",
+   "sentence_id": "de-c2-day19-s06",
+   "fr": "Hier verschwimmen die Grenzen zwischen Kunst und Kitsch.",
+   "ar": "هنا الحدود بين الفن والتفاهة بتتلاشى",
+   "bytes": 31488
+  },
+  {
+   "line": 7,
+   "file": "day19-line007.mp3",
+   "sentence_id": "de-c2-day19-s07",
+   "fr": "Die Rezension fiel vernichtend aus.",
+   "ar": "النقد كان مدمرا",
+   "bytes": 23808
+  },
+  {
+   "line": 8,
+   "file": "day19-line008.mp3",
+   "sentence_id": "de-c2-day19-s08",
+   "fr": "Seine Bilder strahlen eine eigentümliche Ruhe aus.",
+   "ar": "لوحاته بتشع هدوء غريب",
+   "bytes": 28224
+  },
+  {
+   "line": 9,
+   "file": "day19-line009.mp3",
+   "sentence_id": "de-c2-day19-s09",
+   "fr": "Die Installation fordert den Betrachter zur Teilnahme auf.",
+   "ar": "التركيب الفني بيدعو المشاهد للمشاركة",
+   "bytes": 29952
+  },
+  {
+   "line": 10,
+   "file": "day19-line010.mp3",
+   "sentence_id": "de-c2-day19-s10",
+   "fr": "Kunst ist ein Spiegel, der mehr verrät, als man sehen will.",
+   "ar": "الفن مراية بتكشف أكتر مما نحب نشوف",
+   "bytes": 34752
+  },
+  {
+   "line": 11,
+   "file": "day19-line011.mp3",
+   "sentence_id": "de-c2-day19-s11",
+   "fr": "Diese Retrospektive zeichnet vierzig Jahre Schaffen nach.",
+   "ar": "المعرض الاستعادي بيرجع أربعين سنة من الإبداع",
+   "bytes": 33984
+  },
+  {
+   "line": 12,
+   "file": "day19-line012.mp3",
+   "sentence_id": "de-c2-day19-s12",
+   "fr": "Das Gemälde entzieht sich jeder eindeutigen Auslegung.",
+   "ar": "اللوحة بترفض أي تفسير واحد",
+   "bytes": 31872
+  },
+  {
+   "line": 13,
+   "file": "day19-line013.mp3",
+   "sentence_id": "de-c2-day19-s13",
+   "fr": "Der Kritiker würdigt ein kühnes und zutiefst originelles Werk.",
+   "ar": "الناقد بيقدر عمل جريء وأصلي جدا",
+   "bytes": 36672
+  },
+  {
+   "line": 14,
+   "file": "day19-line014.mp3",
+   "sentence_id": "de-c2-day19-s14",
+   "fr": "Die Handschrift des Malers ist in jedem Pinselstrich sichtbar.",
+   "ar": "أسلوب الرسام باين في كل ضربة فرشاة",
+   "bytes": 37248
+  },
+  {
+   "line": 15,
+   "file": "day19-line015.mp3",
+   "sentence_id": "de-c2-day19-s15",
+   "fr": "Kunst gibt nicht das Sichtbare wieder, sie macht sichtbar.",
+   "ar": "الفن مش بيعيد المرئي بل بيخلق الرؤية",
+   "bytes": 32448
+  }
+ ]
+}

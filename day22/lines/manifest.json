@@ -1,0 +1,128 @@
+{
+ "level": "c2",
+ "day": 22,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day22-line001.mp3",
+   "sentence_id": "de-c2-day22-s01",
+   "fr": "Die Städte wachsen schneller, als die Infrastruktur mithalten kann.",
+   "ar": "المدن بتكبر أسرع من البنية التحتية",
+   "bytes": 29952
+  },
+  {
+   "line": 2,
+   "file": "day22-line002.mp3",
+   "sentence_id": "de-c2-day22-s02",
+   "fr": "Bezahlbarer Wohnraum wird zur sozialen Frage.",
+   "ar": "السكن بسعر معقول بقى قضية اجتماعية",
+   "bytes": 26304
+  },
+  {
+   "line": 3,
+   "file": "day22-line003.mp3",
+   "sentence_id": "de-c2-day22-s03",
+   "fr": "Begrünte Dächer verbessern das Stadtklima.",
+   "ar": "الأسطح الخضرا بتحسن مناخ المدينة",
+   "bytes": 24384
+  },
+  {
+   "line": 4,
+   "file": "day22-line004.mp3",
+   "sentence_id": "de-c2-day22-s04",
+   "fr": "Der Verkehr erstickt die Innenstädte.",
+   "ar": "الزحمة بتخنق وسط المدن",
+   "bytes": 23424
+  },
+  {
+   "line": 5,
+   "file": "day22-line005.mp3",
+   "sentence_id": "de-c2-day22-s05",
+   "fr": "Öffentliche Plätze fördern die Begegnung.",
+   "ar": "الميادين العامة بتشجع اللقاء",
+   "bytes": 22848
+  },
+  {
+   "line": 6,
+   "file": "day22-line006.mp3",
+   "sentence_id": "de-c2-day22-s06",
+   "fr": "Die Stadtplanung muss langfristig denken.",
+   "ar": "تخطيط المدن لازم يفكر على المدى البعيد",
+   "bytes": 24192
+  },
+  {
+   "line": 7,
+   "file": "day22-line007.mp3",
+   "sentence_id": "de-c2-day22-s07",
+   "fr": "Gentrifizierung verdrängt alteingesessene Bewohner.",
+   "ar": "التحول الراقي بيزيح السكان القدام",
+   "bytes": 30912
+  },
+  {
+   "line": 8,
+   "file": "day22-line008.mp3",
+   "sentence_id": "de-c2-day22-s08",
+   "fr": "Fußgängerzonen beleben den Einzelhandel.",
+   "ar": "مناطق المشاة بتنعش تجارة التجزئة",
+   "bytes": 23808
+  },
+  {
+   "line": 9,
+   "file": "day22-line009.mp3",
+   "sentence_id": "de-c2-day22-s09",
+   "fr": "Eine lebenswerte Stadt bietet Raum für alle.",
+   "ar": "المدينة اللي تستاهل العيش فيها فيها مكان للكل",
+   "bytes": 27072
+  },
+  {
+   "line": 10,
+   "file": "day22-line010.mp3",
+   "sentence_id": "de-c2-day22-s10",
+   "fr": "Architektur prägt das Lebensgefühl ihrer Bewohner.",
+   "ar": "العمارة بتشكل إحساس سكانها بالحياة",
+   "bytes": 29184
+  },
+  {
+   "line": 11,
+   "file": "day22-line011.mp3",
+   "sentence_id": "de-c2-day22-s11",
+   "fr": "Die Stadt wächst schneller als ihr Verkehrsnetz.",
+   "ar": "المدينة بتكبر أسرع من شبكة المواصلات",
+   "bytes": 25344
+  },
+  {
+   "line": 12,
+   "file": "day22-line012.mp3",
+   "sentence_id": "de-c2-day22-s12",
+   "fr": "Bezahlbarer Wohnraum wird zur gesellschaftlichen Kernfrage.",
+   "ar": "السكن بسعر معقول بقى قضية مجتمع أساسية",
+   "bytes": 33792
+  },
+  {
+   "line": 13,
+   "file": "day22-line013.mp3",
+   "sentence_id": "de-c2-day22-s13",
+   "fr": "Grünflächen sind die Lungen der Stadt.",
+   "ar": "المساحات الخضرا هي رئة المدينة",
+   "bytes": 23424
+  },
+  {
+   "line": 14,
+   "file": "day22-line014.mp3",
+   "sentence_id": "de-c2-day22-s14",
+   "fr": "Gentrifizierung verdrängt Menschen mit geringem Einkommen aus den Zentren.",
+   "ar": "التحول الراقي بيطرد الناس البسيطة من وسط المدن",
+   "bytes": 40512
+  },
+  {
+   "line": 15,
+   "file": "day22-line015.mp3",
+   "sentence_id": "de-c2-day22-s15",
+   "fr": "Die Stadtplanung prägt, wie wir zusammenleben.",
+   "ar": "التخطيط العمراني بيشكل إزاي بنعيش مع بعض",
+   "bytes": 30528
+  }
+ ]
+}
