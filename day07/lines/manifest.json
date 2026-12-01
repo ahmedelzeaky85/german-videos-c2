@@ -1,0 +1,128 @@
+{
+ "level": "c2",
+ "day": 7,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day07-line001.mp3",
+   "sentence_id": "de-c2-day07-s01",
+   "fr": "Die vorliegende Arbeit geht der Frage nach, inwiefern Sprache Denken prägt.",
+   "ar": "البحث ده بيدرس إلى أي مدى اللغة بتشكل التفكير",
+   "bytes": 42624
+  },
+  {
+   "line": 2,
+   "file": "day07-line002.mp3",
+   "sentence_id": "de-c2-day07-s02",
+   "fr": "Zunächst ist der Begriff zu klären.",
+   "ar": "الأول لازم نوضح المصطلح",
+   "bytes": 20928
+  },
+  {
+   "line": 3,
+   "file": "day07-line003.mp3",
+   "sentence_id": "de-c2-day07-s03",
+   "fr": "Die Hypothese wird anhand dreier Fallstudien überprüft.",
+   "ar": "الفرضية هتتختبر من خلال تلات دراسات حالة",
+   "bytes": 30912
+  },
+  {
+   "line": 4,
+   "file": "day07-line004.mp3",
+   "sentence_id": "de-c2-day07-s04",
+   "fr": "Die Methodik orientiert sich an qualitativen Verfahren.",
+   "ar": "المنهج بيعتمد على الطرق النوعية",
+   "bytes": 31104
+  },
+  {
+   "line": 5,
+   "file": "day07-line005.mp3",
+   "sentence_id": "de-c2-day07-s05",
+   "fr": "Die Befunde stehen im Einklang mit früheren Untersuchungen.",
+   "ar": "النتايج متفقة مع دراسات سابقة",
+   "bytes": 31104
+  },
+  {
+   "line": 6,
+   "file": "day07-line006.mp3",
+   "sentence_id": "de-c2-day07-s06",
+   "fr": "Dies legt den Schluss nahe, dass weitere Faktoren eine Rolle spielen.",
+   "ar": "ده بيدل على إن فيه عوامل تانية ليها دور",
+   "bytes": 39168
+  },
+  {
+   "line": 7,
+   "file": "day07-line007.mp3",
+   "sentence_id": "de-c2-day07-s07",
+   "fr": "Einschränkend ist anzumerken, dass die Stichprobe begrenzt war.",
+   "ar": "كتحفظ لازم نقول إن العينة كانت محدودة",
+   "bytes": 35328
+  },
+  {
+   "line": 8,
+   "file": "day07-line008.mp3",
+   "sentence_id": "de-c2-day07-s08",
+   "fr": "Die Ergebnisse sind nur bedingt verallgemeinerbar.",
+   "ar": "النتايج مش قابلة للتعميم إلا بشروط",
+   "bytes": 28224
+  },
+  {
+   "line": 9,
+   "file": "day07-line009.mp3",
+   "sentence_id": "de-c2-day07-s09",
+   "fr": "Weiterer Forschungsbedarf besteht im Bereich der Langzeitwirkungen.",
+   "ar": "لسه فيه حاجة لبحوث إضافية في التأثيرات بعيدة المدى",
+   "bytes": 35712
+  },
+  {
+   "line": 10,
+   "file": "day07-line010.mp3",
+   "sentence_id": "de-c2-day07-s10",
+   "fr": "Abschließend lässt sich resümieren, dass die Ausgangsthese bestätigt wurde.",
+   "ar": "في الختام نقدر نلخص إن الفرضية الأصلية اتأكدت",
+   "bytes": 39744
+  },
+  {
+   "line": 11,
+   "file": "day07-line011.mp3",
+   "sentence_id": "de-c2-day07-s11",
+   "fr": "Die vorliegende Studie analysiert die Mechanismen der Überzeugung.",
+   "ar": "الدراسة دي بتحلل آليات الإقناع",
+   "bytes": 38208
+  },
+  {
+   "line": 12,
+   "file": "day07-line012.mp3",
+   "sentence_id": "de-c2-day07-s12",
+   "fr": "Die Ergebnisse stützen die Ausgangshypothese.",
+   "ar": "النتايج بتدعم الفرضية الأولى",
+   "bytes": 28032
+  },
+  {
+   "line": 13,
+   "file": "day07-line013.mp3",
+   "sentence_id": "de-c2-day07-s13",
+   "fr": "Mehrere methodische Grenzen sind zu nennen.",
+   "ar": "فيه عدة حدود منهجية لازم تتذكر",
+   "bytes": 28608
+  },
+  {
+   "line": 14,
+   "file": "day07-line014.mp3",
+   "sentence_id": "de-c2-day07-s14",
+   "fr": "Dieser Ansatz knüpft an frühere Arbeiten an.",
+   "ar": "المنهج ده بيكمل أبحاث سابقة",
+   "bytes": 30144
+  },
+  {
+   "line": 15,
+   "file": "day07-line015.mp3",
+   "sentence_id": "de-c2-day07-s15",
+   "fr": "Die Tragweite dieser Schlüsse bleibt zu prüfen.",
+   "ar": "مدى هذه الاستنتاجات لسه محتاج فحص",
+   "bytes": 27072
+  }
+ ]
+}

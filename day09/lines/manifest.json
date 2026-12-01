@@ -1,0 +1,128 @@
+{
+ "level": "c2",
+ "day": 9,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day09-line001.mp3",
+   "sentence_id": "de-c2-day09-s01",
+   "fr": "Goethe verleiht dem Zweifel eine unvergleichliche Sprache.",
+   "ar": "جوته بيدي الشك لغة ما لهاش مثيل",
+   "bytes": 34944
+  },
+  {
+   "line": 2,
+   "file": "day09-line002.mp3",
+   "sentence_id": "de-c2-day09-s02",
+   "fr": "Der Dichter ringt um das treffende Bild.",
+   "ar": "الشاعر بيصارع عشان يلاقي الصورة المناسبة",
+   "bytes": 23424
+  },
+  {
+   "line": 3,
+   "file": "day09-line003.mp3",
+   "sentence_id": "de-c2-day09-s03",
+   "fr": "Das Drama beschreibt den Konflikt zwischen Pflicht und Neigung.",
+   "ar": "الدراما بتصف الصراع بين الواجب والميل",
+   "bytes": 32448
+  },
+  {
+   "line": 4,
+   "file": "day09-line004.mp3",
+   "sentence_id": "de-c2-day09-s04",
+   "fr": "Die Klassik strebt nach Harmonie und Maß.",
+   "ar": "المدرسة الكلاسيكية بتسعى للانسجام والاعتدال",
+   "bytes": 28032
+  },
+  {
+   "line": 5,
+   "file": "day09-line005.mp3",
+   "sentence_id": "de-c2-day09-s05",
+   "fr": "Im Faust verkörpert sich das Streben des Menschen nach Erkenntnis.",
+   "ar": "في فاوست بيتجسد سعي الإنسان للمعرفة",
+   "bytes": 35712
+  },
+  {
+   "line": 6,
+   "file": "day09-line006.mp3",
+   "sentence_id": "de-c2-day09-s06",
+   "fr": "Der Roman gilt als Meilenstein der Weltliteratur.",
+   "ar": "الرواية بتعتبر علامة في الأدب العالمي",
+   "bytes": 30144
+  },
+  {
+   "line": 7,
+   "file": "day09-line007.mp3",
+   "sentence_id": "de-c2-day09-s07",
+   "fr": "Die Verse fließen in feierlichem Ton dahin.",
+   "ar": "الأبيات بتنساب بنبرة مهيبة",
+   "bytes": 31104
+  },
+  {
+   "line": 8,
+   "file": "day09-line008.mp3",
+   "sentence_id": "de-c2-day09-s08",
+   "fr": "Schiller beschwört den Geist der Freiheit.",
+   "ar": "شيلر بيستحضر روح الحرية",
+   "bytes": 25344
+  },
+  {
+   "line": 9,
+   "file": "day09-line009.mp3",
+   "sentence_id": "de-c2-day09-s09",
+   "fr": "Das Werk überdauert die Zeiten.",
+   "ar": "العمل بيعدي الأزمنة",
+   "bytes": 20928
+  },
+  {
+   "line": 10,
+   "file": "day09-line010.mp3",
+   "sentence_id": "de-c2-day09-s10",
+   "fr": "Die Lektüre erschließt sich erst beim zweiten Lesen.",
+   "ar": "القراءة بتتفتح بس في المرة التانية",
+   "bytes": 27072
+  },
+  {
+   "line": 11,
+   "file": "day09-line011.mp3",
+   "sentence_id": "de-c2-day09-s11",
+   "fr": "Der Romancier zeichnet seine Figuren mit vollendeter Kunst.",
+   "ar": "الروائي بيرسم شخصياته بفن كامل",
+   "bytes": 36288
+  },
+  {
+   "line": 12,
+   "file": "day09-line012.mp3",
+   "sentence_id": "de-c2-day09-s12",
+   "fr": "Die Verse entfalten sich in klassischer Erhabenheit.",
+   "ar": "الأبيات بتتفتح بجلال كلاسيكي",
+   "bytes": 31104
+  },
+  {
+   "line": 13,
+   "file": "day09-line013.mp3",
+   "sentence_id": "de-c2-day09-s13",
+   "fr": "Die Tragödie inszeniert den Konflikt zwischen Pflicht und Leidenschaft.",
+   "ar": "التراجيديا بتعرض الصراع بين الواجب والعاطفة",
+   "bytes": 36672
+  },
+  {
+   "line": 14,
+   "file": "day09-line014.mp3",
+   "sentence_id": "de-c2-day09-s14",
+   "fr": "Das Werk hat die Jahrhunderte überdauert, ohne zu altern.",
+   "ar": "العمل ده عدى القرون من غير ما يهرم",
+   "bytes": 33984
+  },
+  {
+   "line": 15,
+   "file": "day09-line015.mp3",
+   "sentence_id": "de-c2-day09-s15",
+   "fr": "Der Stil verschmilzt bei ihm mit dem Gedanken.",
+   "ar": "الأسلوب عنده بيندمج مع الفكر",
+   "bytes": 26688
+  }
+ ]
+}
