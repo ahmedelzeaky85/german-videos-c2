@@ -1,0 +1,128 @@
+{
+ "level": "c2",
+ "day": 17,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day17-line001.mp3",
+   "sentence_id": "de-c2-day17-s01",
+   "fr": "Jeder trägt Verantwortung für die Folgen seines Handelns.",
+   "ar": "كل واحد مسؤول عن نتايج أفعاله",
+   "bytes": 29568
+  },
+  {
+   "line": 2,
+   "file": "day17-line002.mp3",
+   "sentence_id": "de-c2-day17-s02",
+   "fr": "Das Gewissen ist die innere Instanz moralischen Urteilens.",
+   "ar": "الضمير هو الجهة الداخلية للحكم الأخلاقي",
+   "bytes": 35328
+  },
+  {
+   "line": 3,
+   "file": "day17-line003.mp3",
+   "sentence_id": "de-c2-day17-s03",
+   "fr": "Nicht alles, was erlaubt ist, ist auch moralisch richtig.",
+   "ar": "مش كل اللي مسموح هو الصح أخلاقيا",
+   "bytes": 31104
+  },
+  {
+   "line": 4,
+   "file": "day17-line004.mp3",
+   "sentence_id": "de-c2-day17-s04",
+   "fr": "Die Würde des Menschen ist unantastbar.",
+   "ar": "كرامة الإنسان لا تمس",
+   "bytes": 24384
+  },
+  {
+   "line": 5,
+   "file": "day17-line005.mp3",
+   "sentence_id": "de-c2-day17-s05",
+   "fr": "Ehrlichkeit kann unbequem, aber niemals falsch sein.",
+   "ar": "الصدق ممكن يكون مزعج بس عمره ما يكون غلط",
+   "bytes": 32064
+  },
+  {
+   "line": 6,
+   "file": "day17-line006.mp3",
+   "sentence_id": "de-c2-day17-s06",
+   "fr": "Wer Macht hat, muss sich an höheren Maßstäben messen lassen.",
+   "ar": "اللي عنده سلطة لازم يتقاس بمعايير أعلى",
+   "bytes": 35904
+  },
+  {
+   "line": 7,
+   "file": "day17-line007.mp3",
+   "sentence_id": "de-c2-day17-s07",
+   "fr": "Moralischer Mut zeigt sich im Alltag.",
+   "ar": "الشجاعة الأخلاقية بتبان في الحياة اليومية",
+   "bytes": 24768
+  },
+  {
+   "line": 8,
+   "file": "day17-line008.mp3",
+   "sentence_id": "de-c2-day17-s08",
+   "fr": "Der Zweck heiligt nicht jedes Mittel.",
+   "ar": "الغاية مش بتبرر كل وسيلة",
+   "bytes": 20928
+  },
+  {
+   "line": 9,
+   "file": "day17-line009.mp3",
+   "sentence_id": "de-c2-day17-s09",
+   "fr": "Verantwortung endet nicht an der eigenen Haustür.",
+   "ar": "المسؤولية مش بتنتهي عند باب بيتنا",
+   "bytes": 24384
+  },
+  {
+   "line": 10,
+   "file": "day17-line010.mp3",
+   "sentence_id": "de-c2-day17-s10",
+   "fr": "Gerechtes Handeln setzt Mitgefühl voraus.",
+   "ar": "التصرف العادل بيتطلب رحمة",
+   "bytes": 26688
+  },
+  {
+   "line": 11,
+   "file": "day17-line011.mp3",
+   "sentence_id": "de-c2-day17-s11",
+   "fr": "Verantwortung beginnt dort, wo die Ausrede endet.",
+   "ar": "المسؤولية بتبدأ لما العذر بينتهي",
+   "bytes": 30912
+  },
+  {
+   "line": 12,
+   "file": "day17-line012.mp3",
+   "sentence_id": "de-c2-day17-s12",
+   "fr": "Nach seinem Gewissen zu handeln heißt, die Folgen zu tragen.",
+   "ar": "التصرف حسب الضمير معناه تحمل النتايج",
+   "bytes": 31104
+  },
+  {
+   "line": 13,
+   "file": "day17-line013.mp3",
+   "sentence_id": "de-c2-day17-s13",
+   "fr": "Die Menschenwürde duldet keine Ausnahme.",
+   "ar": "كرامة الإنسان ما بتقبلش استثناء",
+   "bytes": 24768
+  },
+  {
+   "line": 14,
+   "file": "day17-line014.mp3",
+   "sentence_id": "de-c2-day17-s14",
+   "fr": "Man kann nicht jedes Mittel mit dem Zweck rechtfertigen.",
+   "ar": "مش نقدر نبرر كل وسيلة بالغاية",
+   "bytes": 30912
+  },
+  {
+   "line": 15,
+   "file": "day17-line015.mp3",
+   "sentence_id": "de-c2-day17-s15",
+   "fr": "Moralischer Mut heißt, Nein zu sagen, wenn alle Ja sagen.",
+   "ar": "الشجاعة الأخلاقية إنك تقول لأ لما الكل بيقول أيوه",
+   "bytes": 40512
+  }
+ ]
+}
