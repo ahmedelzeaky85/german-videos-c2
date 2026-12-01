@@ -1,0 +1,128 @@
+{
+ "level": "c2",
+ "day": 27,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day27-line001.mp3",
+   "sentence_id": "de-c2-day27-s01",
+   "fr": "Eine gute Rede beginnt mit einem starken ersten Satz.",
+   "ar": "الخطبة الحلوة بتبدأ بجملة أولى قوية",
+   "bytes": 31104
+  },
+  {
+   "line": 2,
+   "file": "day27-line002.mp3",
+   "sentence_id": "de-c2-day27-s02",
+   "fr": "Der Redner fesselte das Publikum von der ersten Minute an.",
+   "ar": "الخطيب شد الجمهور من أول دقيقة",
+   "bytes": 33792
+  },
+  {
+   "line": 3,
+   "file": "day27-line003.mp3",
+   "sentence_id": "de-c2-day27-s03",
+   "fr": "Wiederholung verleiht dem Gesagten Nachdruck.",
+   "ar": "التكرار بيدي الكلام قوة",
+   "bytes": 28032
+  },
+  {
+   "line": 4,
+   "file": "day27-line004.mp3",
+   "sentence_id": "de-c2-day27-s04",
+   "fr": "Eine Pause kann wirkungsvoller sein als ein Wort.",
+   "ar": "وقفة ممكن تكون أقوى من كلمة",
+   "bytes": 28224
+  },
+  {
+   "line": 5,
+   "file": "day27-line005.mp3",
+   "sentence_id": "de-c2-day27-s05",
+   "fr": "Überzeugen heißt, Menschen zum eigenen Denken zu bewegen.",
+   "ar": "الإقناع معناه تحريك الناس للتفكير بنفسهم",
+   "bytes": 34368
+  },
+  {
+   "line": 6,
+   "file": "day27-line006.mp3",
+   "sentence_id": "de-c2-day27-s06",
+   "fr": "Geschichten bleiben länger im Gedächtnis als Zahlen.",
+   "ar": "القصص بتفضل في الذاكرة أكتر من الأرقام",
+   "bytes": 30144
+  },
+  {
+   "line": 7,
+   "file": "day27-line007.mp3",
+   "sentence_id": "de-c2-day27-s07",
+   "fr": "Der Tonfall verrät oft mehr als der Inhalt.",
+   "ar": "نبرة الصوت بتكشف أكتر من المحتوى",
+   "bytes": 26112
+  },
+  {
+   "line": 8,
+   "file": "day27-line008.mp3",
+   "sentence_id": "de-c2-day27-s08",
+   "fr": "Rhetorik ohne Wahrhaftigkeit ist bloße Effekthascherei.",
+   "ar": "الخطابة من غير صدق مجرد استعراض",
+   "bytes": 35328
+  },
+  {
+   "line": 9,
+   "file": "day27-line009.mp3",
+   "sentence_id": "de-c2-day27-s09",
+   "fr": "Wer zuhören kann, redet besser.",
+   "ar": "اللي بيعرف يسمع بيتكلم أحسن",
+   "bytes": 22272
+  },
+  {
+   "line": 10,
+   "file": "day27-line010.mp3",
+   "sentence_id": "de-c2-day27-s10",
+   "fr": "Das letzte Wort ist selten das beste.",
+   "ar": "الكلمة الأخيرة نادرا ما تكون الأحسن",
+   "bytes": 27264
+  },
+  {
+   "line": 11,
+   "file": "day27-line011.mp3",
+   "sentence_id": "de-c2-day27-s11",
+   "fr": "Ein guter Redner fesselt schon mit dem ersten Satz.",
+   "ar": "الخطيب الكويس بيشد من أول جملة",
+   "bytes": 28992
+  },
+  {
+   "line": 12,
+   "file": "day27-line012.mp3",
+   "sentence_id": "de-c2-day27-s12",
+   "fr": "Die Wiederholung ist eines der wichtigsten Mittel der Rhetorik.",
+   "ar": "التكرار من أهم أدوات البلاغة",
+   "bytes": 32832
+  },
+  {
+   "line": 13,
+   "file": "day27-line013.mp3",
+   "sentence_id": "de-c2-day27-s13",
+   "fr": "Das rechte Schweigen wiegt jede Rede auf.",
+   "ar": "الصمت في مكانه بيساوي أي خطبة",
+   "bytes": 28608
+  },
+  {
+   "line": 14,
+   "file": "day27-line014.mp3",
+   "sentence_id": "de-c2-day27-s14",
+   "fr": "Überzeugen heißt, den anderen zum eigenen Denken zu bewegen.",
+   "ar": "الإقناع معناه تحريك الآخر للتفكير بنفسه",
+   "bytes": 36672
+  },
+  {
+   "line": 15,
+   "file": "day27-line015.mp3",
+   "sentence_id": "de-c2-day27-s15",
+   "fr": "Eine Geschichte bleibt besser haften als eine Statistik.",
+   "ar": "القصة بتفضل في الذاكرة أكتر من الإحصائية",
+   "bytes": 29568
+  }
+ ]
+}

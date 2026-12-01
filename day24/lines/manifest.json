@@ -1,0 +1,184 @@
+{
+ "level": "c2",
+ "day": 24,
+ "count": 22,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day24-line001.mp3",
+   "sentence_id": "de-c2-day24-s01",
+   "fr": "Omar, glaubst du, dass Maschinen eines Tages denken können?",
+   "ar": "عمر، تفتكر إن الماكينات هتفكر يوم؟",
+   "bytes": 35712
+  },
+  {
+   "line": 2,
+   "file": "day24-line002.mp3",
+   "sentence_id": "de-c2-day24-s02",
+   "fr": "Das hängt davon ab, was man unter Denken versteht.",
+   "ar": "ده بيعتمد على إيه معنى التفكير",
+   "bytes": 30144
+  },
+  {
+   "line": 3,
+   "file": "day24-line003.mp3",
+   "sentence_id": "de-c2-day24-s03",
+   "fr": "Wenn sie Probleme lösen, ist das nicht schon Denken?",
+   "ar": "لو بتحل مشاكل ده مش تفكير؟",
+   "bytes": 28032
+  },
+  {
+   "line": 4,
+   "file": "day24-line004.mp3",
+   "sentence_id": "de-c2-day24-s04",
+   "fr": "Rechnen ist noch kein Verstehen.",
+   "ar": "الحساب لسه مش فهم",
+   "bytes": 17664
+  },
+  {
+   "line": 5,
+   "file": "day24-line005.mp3",
+   "sentence_id": "de-c2-day24-s05",
+   "fr": "Und Bewusstsein?",
+   "ar": "والوعي؟",
+   "bytes": 14592
+  },
+  {
+   "line": 6,
+   "file": "day24-line006.mp3",
+   "sentence_id": "de-c2-day24-s06",
+   "fr": "Das ist die eigentliche Frage.",
+   "ar": "ده السؤال الحقيقي",
+   "bytes": 20352
+  },
+  {
+   "line": 7,
+   "file": "day24-line007.mp3",
+   "sentence_id": "de-c2-day24-s07",
+   "fr": "Niemand kann sie bisher beantworten.",
+   "ar": "محدش قدر يجاوب عليه لحد دلوقتي",
+   "bytes": 22272
+  },
+  {
+   "line": 8,
+   "file": "day24-line008.mp3",
+   "sentence_id": "de-c2-day24-s08",
+   "fr": "Vielleicht ist Bewusstsein an einen Körper gebunden.",
+   "ar": "يمكن الوعي مرتبط بجسم",
+   "bytes": 25152
+  },
+  {
+   "line": 9,
+   "file": "day24-line009.mp3",
+   "sentence_id": "de-c2-day24-s09",
+   "fr": "Oder an Erfahrung.",
+   "ar": "أو بالتجربة",
+   "bytes": 14592
+  },
+  {
+   "line": 10,
+   "file": "day24-line010.mp3",
+   "sentence_id": "de-c2-day24-s10",
+   "fr": "Das wäre ein interessanter Gedanke.",
+   "ar": "دي فكرة مثيرة للاهتمام",
+   "bytes": 20928
+  },
+  {
+   "line": 11,
+   "file": "day24-line011.mp3",
+   "sentence_id": "de-c2-day24-s11",
+   "fr": "Fürchtest du dich vor intelligenten Maschinen?",
+   "ar": "بتخاف من الماكينات الذكية؟",
+   "bytes": 24192
+  },
+  {
+   "line": 12,
+   "file": "day24-line012.mp3",
+   "sentence_id": "de-c2-day24-s12",
+   "fr": "Weniger vor ihnen als vor denen, die sie bauen.",
+   "ar": "أقل منها وأكتر من اللي بيبنوها",
+   "bytes": 28608
+  },
+  {
+   "line": 13,
+   "file": "day24-line013.mp3",
+   "sentence_id": "de-c2-day24-s13",
+   "fr": "Das ist eine kluge Unterscheidung.",
+   "ar": "ده تمييز ذكي",
+   "bytes": 18624
+  },
+  {
+   "line": 14,
+   "file": "day24-line014.mp3",
+   "sentence_id": "de-c2-day24-s14",
+   "fr": "Technik ist nur so gut wie ihre Zwecke.",
+   "ar": "التكنولوجيا كويسة بقدر أهدافها",
+   "bytes": 27264
+  },
+  {
+   "line": 15,
+   "file": "day24-line015.mp3",
+   "sentence_id": "de-c2-day24-s15",
+   "fr": "Wir brauchen klare ethische Regeln.",
+   "ar": "محتاجين قواعد أخلاقية واضحة",
+   "bytes": 20544
+  },
+  {
+   "line": 16,
+   "file": "day24-line016.mp3",
+   "sentence_id": "de-c2-day24-s16",
+   "fr": "Und eine breite öffentliche Debatte.",
+   "ar": "ونقاش عام واسع",
+   "bytes": 23424
+  },
+  {
+   "line": 17,
+   "file": "day24-line017.mp3",
+   "sentence_id": "de-c2-day24-s17",
+   "fr": "Das sehe ich auch so.",
+   "ar": "أنا شايف كده",
+   "bytes": 13248
+  },
+  {
+   "line": 18,
+   "file": "day24-line018.mp3",
+   "sentence_id": "de-c2-day24-s18",
+   "fr": "Sprechen wir morgen weiter?",
+   "ar": "نكمل بكره؟",
+   "bytes": 13824
+  },
+  {
+   "line": 19,
+   "file": "day24-line019.mp3",
+   "sentence_id": "de-c2-day24-s19",
+   "fr": "Gern, ich bringe ein paar Texte mit.",
+   "ar": "بكل سرور هجيب شوية نصوص",
+   "bytes": 19584
+  },
+  {
+   "line": 20,
+   "file": "day24-line020.mp3",
+   "sentence_id": "de-c2-day24-s20",
+   "fr": "Perfekt.",
+   "ar": "ممتاز",
+   "bytes": 10368
+  },
+  {
+   "line": 21,
+   "file": "day24-line021.mp3",
+   "sentence_id": "de-c2-day24-s21",
+   "fr": "Bis dann.",
+   "ar": "لحد بعدين",
+   "bytes": 7488
+  },
+  {
+   "line": 22,
+   "file": "day24-line022.mp3",
+   "sentence_id": "de-c2-day24-s22",
+   "fr": "Bis morgen!",
+   "ar": "لبكره!",
+   "bytes": 9024
+  }
+ ]
+}
